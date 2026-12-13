@@ -1,0 +1,19 @@
+{
+  "n_eruptions": 299,
+  "n_pairs": 298,
+  "n_timed_pairs": 221,
+  "n_estimated_durations": 78,
+  "mean_interval_min": 72.3,
+  "sd_interval_min": 13.9,
+  "interval_after_short_min": 55.6,
+  "interval_after_long_min": 81.2,
+  "share_short": 0.351,
+  "mae_naive_min": 11.9,
+  "mae_type_rule_min": 5.4,
+  "within10_naive": 0.44,
+  "within10_type_rule": 0.883,
+  "slope_min_per_min": 10.6,
+  "intercept_min": 34.9,
+  "r2_duration_vs_next_wait": 0.806,
+  "r_prev_wait_vs_next_wait": -0.703
+}
